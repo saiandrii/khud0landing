@@ -1,0 +1,61 @@
+.headerContainer {
+  display: flex;
+  flex: 1;
+  position: fixed;
+  top: 1rem;
+  width: 100%;
+  align-items: center;
+  z-index: 100000;
+  justify-content: center;
+}
+.header {
+  display: flex;
+
+  flex-direction: row;
+
+  z-index: 1000;
+
+  background-color: #080404;
+
+  height: 75px;
+  width: 90%;
+  color: white;
+  justify-content: space-around;
+  align-items: center;
+  align-self: center;
+
+  transition: all 0.2s ease-out;
+  border: solid;
+  border-radius: 1.5rem;
+  border-color: #bd172e;
+}
+.logo {
+  transition: all 0.2s ease-out;
+  width: 100px;
+  height: 50px;
+  z-index: 100000;
+  position: fixed;
+  cursor: pointer;
+  top: 2rem;
+
+  align-self: flex-start;
+}
+.logo:hover {
+  scale: 1.2;
+}
+
+.headerlinks {
+  flex: 1;
+
+  flex-direction: row;
+  justify-content: flex-end;
+  display: none;
+
+  transition: all 0.2s ease-out;
+}
+
+.headerlinksitem:hover {
+  color: #bd172e;
+  cursor: pointer;
+  font-size: 18px;
+}

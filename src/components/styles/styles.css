@@ -1,0 +1,23 @@
+a {
+  font-size: 18px;
+  cursor: pointer;
+  padding-top: 10px;
+  padding-left: 10px;
+  color: white;
+}
+a:visited {
+  color: white;
+}
+a:link {
+  text-decoration: none;
+  color: white;
+}
+a:hover {
+  color: #bd172e;
+}
+
+p {
+  font-size: 30px;
+  font-weight: bold;
+  color: rgb(250, 235, 215);
+}
