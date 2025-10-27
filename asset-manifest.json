@@ -1,25 +1,9 @@
 {
   "files": {
     "main.css": "/khud0landing/static/css/main.23361bf6.css",
-    "main.js": "/khud0landing/static/js/main.fac811a2.js",
+    "main.js": "/khud0landing/static/js/main.51649181.js",
     "static/js/453.215a3ec2.chunk.js": "/khud0landing/static/js/453.215a3ec2.chunk.js",
-    "static/media/stormyvideo.mp4": "/khud0landing/static/media/stormyvideo.32b58c3ac267a0bc63bd.mp4",
-    "static/media/aliensvideo.mp4": "/khud0landing/static/media/aliensvideo.2b8c8196d93bc981699a.mp4",
-    "static/media/naryvideo.mp4": "/khud0landing/static/media/naryvideo.6e34eebbff14d595f19b.mp4",
-    "static/media/ninpovideo.mp4": "/khud0landing/static/media/ninpovideo.93f25d6982cb7c788009.mp4",
-    "static/media/maggievideo.mp4": "/khud0landing/static/media/maggievideo.42e4013b03a664624b48.mp4",
-    "static/media/plastrisvideo.mp4": "/khud0landing/static/media/plastrisvideo.590c311c9c3317bc070e.mp4",
-    "static/media/mossyvideo.mp4": "/khud0landing/static/media/mossyvideo.daf8589a98e49baecf54.mp4",
-    "static/media/trashvideo.mp4": "/khud0landing/static/media/trashvideo.dc694779ca1fd626f684.mp4",
-    "static/media/blowvideo.mp4": "/khud0landing/static/media/blowvideo.3c5ad0d4c1dd3011490a.mp4",
-    "static/media/grizzlandvideo.mp4": "/khud0landing/static/media/grizzlandvideo.1adba36878bb5c44dc9f.mp4",
-    "static/media/rampagevideo.mp4": "/khud0landing/static/media/rampagevideo.7c4104e100629c5d85fd.mp4",
-    "static/media/shatrisvideo.mp4": "/khud0landing/static/media/shatrisvideo.1310dca2b5ccd3ebbadc.mp4",
     "static/media/grizzland.png": "/khud0landing/static/media/grizzland.16a6f4c4ade7ee12ab7f.png",
-    "static/media/marsvideo.mp4": "/khud0landing/static/media/marsvideo.615cf3c42bf68f74ccfb.mp4",
-    "static/media/galacticvideo.mp4": "/khud0landing/static/media/galacticvideo.49d50cf218395b8835d1.mp4",
-    "static/media/alivevideo.mp4": "/khud0landing/static/media/alivevideo.209663c12196928012d1.mp4",
-    "static/media/immovideo.mp4": "/khud0landing/static/media/immovideo.9d55a55dcd53b2ba4656.mp4",
     "static/media/alive.png": "/khud0landing/static/media/alive.60c17a663b864c30f577.png",
     "static/media/galactic.png": "/khud0landing/static/media/galactic.606466b619955900a801.png",
     "static/media/plastris.png": "/khud0landing/static/media/plastris.0951ca890710da9ee645.png",
@@ -39,11 +23,11 @@
     "static/media/logo.svg": "/khud0landing/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
     "index.html": "/khud0landing/index.html",
     "main.23361bf6.css.map": "/khud0landing/static/css/main.23361bf6.css.map",
-    "main.fac811a2.js.map": "/khud0landing/static/js/main.fac811a2.js.map",
+    "main.51649181.js.map": "/khud0landing/static/js/main.51649181.js.map",
     "453.215a3ec2.chunk.js.map": "/khud0landing/static/js/453.215a3ec2.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.23361bf6.css",
-    "static/js/main.fac811a2.js"
+    "static/js/main.51649181.js"
   ]
 }
